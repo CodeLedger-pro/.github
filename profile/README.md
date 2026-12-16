@@ -41,8 +41,7 @@ We help growing businesses run on one system — not a pile of spreadsheets, dis
 Most engagements begin with a short discovery.
 
 - **Email:** [hello@codeledger.org](mailto:hello@codeledger.org)  
-- **Website / portfolio:** ask for a walkthrough of [CodeLedger-portfolio](https://github.com/CodeLedger-pro/CodeLedger-portfolio)  
-- **Upwork:** CodeLedger Agency  
+- **Upwork:** [CodeLedger Agency](https://www.upwork.com/agencies/2130215921010316135/)  
 
 ---
 
